@@ -1,4 +1,5 @@
 function Home() {
+
   return (
 
     <div className="hero">
@@ -18,31 +19,16 @@ function Home() {
 
         </p>
 
-        <div className="hero-features">
-
-          <span>
-            🏋 Workout Plans
-          </span>
-
-          <span>
-            ❤️ Favorites
-          </span>
-
-          <span>
-            🧮 BMI Calculator
-          </span>
-
-          <span>
-            📱 Responsive Design
-          </span>
-
-        </div>
+        <h2>
+          Transform Your Body, Transform Your Life
+        </h2>
 
       </div>
 
     </div>
 
   );
+
 }
 
 export default Home;
