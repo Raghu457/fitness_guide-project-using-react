@@ -21,7 +21,7 @@ import Logout from "../pages/Logout";
 
 import Favorites from "../pages/Favorites";
 
-import BMI from "../pages/BMI";
+import Bmi from "../pages/Bmi";
 
 import ProtectedRoute
 from "./ProtectedRoute";
@@ -54,7 +54,7 @@ function AppRoutes() {
 
       <Route
         path="/bmi"
-        element={<BMI />}
+        element={<Bmi />}
       />
 
       <Route
